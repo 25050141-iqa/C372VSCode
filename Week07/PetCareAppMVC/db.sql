@@ -6,6 +6,9 @@ CREATE DATABASE IF NOT EXISTS petcare
 USE petcare;
 
 -- Drop child tables first
+DROP TABLE IF EXISTS monthly_orders;
+DROP TABLE IF EXISTS subscriptions;
+DROP TABLE IF EXISTS subscription_plans;
 DROP TABLE IF EXISTS payments;
 DROP TABLE IF EXISTS service_bookings;
 DROP TABLE IF EXISTS services;
